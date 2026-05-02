@@ -2,5 +2,17 @@
 name = "anagram-brute-force"
 version = "0.1.0"
 edition = "2024"
+description = "Enumerate strings matching a regex-like pattern format (CLI: abf)"
+
+[[bin]]
+name = "abf"
+path = "src/main.rs"
 
 [dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+regex = "1"
+
+[dev-dependencies]
+pretty_assertions = "1.4.1"
+rstest = "0.26.1"

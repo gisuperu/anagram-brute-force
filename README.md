@@ -13,6 +13,18 @@
 
 - Rust（エディション 2024 が使えるツールチェーン）
 
+## Formatter / Linter
+
+- 保存時 formatter: `.vscode/settings.json` で Rust の `formatOnSave` を有効化済み
+- commit時 formatter/linter: `.githooks/pre-commit` で `cargo fmt --check` と `cargo clippy -D warnings` を実行
+
+### Git hook の有効化（初回のみ）
+
+```bash
+git config core.hooksPath .githooks
+chmod +x .githooks/pre-commit scripts/pre-commit.sh
+```
+
 ## ビルドと実行
 
 ```bash
